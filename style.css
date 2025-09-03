@@ -23,7 +23,7 @@ background: #004d4d;
 gap: 20px;
 padding: 20px;
 color: white;
-border-radius: 10px;
+border-radius: 0 0 50px 50px;
 }
 .header-left {
     display: flex;
@@ -52,7 +52,12 @@ border-radius: 10px;
     font-weight: bold;
     display: inline-block ;
 }
-
+.about-text {
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 500px;
+    margin-right: 40px;
+}
 .about .container {
     display: flex;
     align-items: center;
@@ -61,10 +66,9 @@ border-radius: 10px;
 }
 
 .about-left img {
-    width: 150px;
-    height: 150px;
-    margin-right: 2rem;
-    margin-left: 1rem;
+    max-width: 250px;
+    height: auto;
+    border-radius: 12px;
 }
 
 .certificates {
